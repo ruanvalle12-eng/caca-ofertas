@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827"><title>Criar anúncios — Caça Ofertas</title>
+<style>
+:root{--ink:#101827;--lime:#c8f169;--paper:#f5f6f1;--muted:#687386;--line:#e4e7df}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px Arial,sans-serif}.top{background:var(--ink);color:white;padding:17px max(calc((100% - 1100px)/2),5%);display:flex;justify-content:space-between;align-items:center}.brand{font-weight:800;font-size:19px}.brand span{color:var(--lime)}a{color:inherit}.back{font-size:13px;color:var(--lime);text-decoration:none}.wrap{max-width:1100px;margin:35px auto;padding:0 20px}.intro h1{font-size:34px;margin:8px 0}.intro p{color:var(--muted);line-height:1.6}.tag{font-size:10px;font-weight:800;letter-spacing:2px;color:#718b3c}.layout{display:grid;grid-template-columns:1fr 360px;gap:25px;margin-top:25px}.panel{background:white;border:1px solid var(--line);border-radius:14px;padding:22px}.panel h2{font-size:17px;margin:0 0 18px}.field{margin-bottom:15px}.field label{display:block;font-size:12px;font-weight:700;margin-bottom:7px}.field input,.field textarea,.field select{width:100%;border:1px solid #dfe3d8;border-radius:8px;padding:12px;font:14px Arial;background:#fff}.field textarea{min-height:75px;resize:vertical}.hint{font-size:11px;color:var(--muted);line-height:1.5;margin-top:6px}.upload{border:1px dashed #bac69f;background:#f8faF3;padding:18px;border-radius:9px;text-align:center}.upload input{border:0;padding:5px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.btn{border:0;border-radius:8px;padding:13px 17px;font-weight:800;cursor:pointer;background:var(--lime);color:var(--ink)}.btn.dark{background:var(--ink);color:white}.btn:disabled{opacity:.5;cursor:not-allowed}.preview{position:sticky;top:15px}.phone{width:100%;max-width:270px;margin:0 auto;background:#111;border-radius:28px;padding:10px;box-shadow:0 12px 35px #10182720}.phone canvas{width:100%;display:block;border-radius:19px;background:#202b3d;aspect-ratio:9/16}.preview p{text-align:center;color:var(--muted);font-size:11px;line-height:1.5}.status{font-size:12px;color:var(--muted);margin-top:12px;min-height:18px}.social{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}.social a{display:block;text-align:center;text-decoration:none;background:#f0f3e9;border:1px solid var(--line);border-radius:8px;padding:12px;font-size:12px;font-weight:700}.notice{margin-top:20px;background:#f1f4e9;border-radius:9px;padding:13px;font-size:11px;line-height:1.6;color:#566044}.small{font-size:10px;color:var(--muted);line-height:1.5;margin-top:12px}@media(max-width:800px){.layout{grid-template-columns:1fr}.preview{position:static;grid-row:1}.phone{max-width:220px}.wrap{margin:25px auto}.intro h1{font-size:29px}.panel{padding:17px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="brand">caça<span>ofertas</span> / anúncios</div><a class="back" href="index.html">← Voltar à loja</a></header>
+<main class="wrap">
+<section class="intro"><div class="tag">FERRAMENTA DE DIVULGAÇÃO</div><h1>Crie seu vídeo de anúncio</h1><p>Monte um vídeo vertical para divulgar produtos da Shopee, Mercado Livre ou Amazon. Preencha os dados, escolha uma foto e gere o arquivo para publicar.</p></section>
+<div class="layout">
+<section class="panel">
+<h2>1. Informações do produto</h2>
+<div class="field"><label for="title">Nome do produto *</label><input id="title" maxlength="70" placeholder="Ex.: Fone Bluetooth sem fio"></div>
+<div class="field"><label for="price">Preço (opcional)</label><input id="price" maxlength="30" placeholder="Ex.: R$ 59,90"></div>
+<div class="field"><label for="store">Loja</label><select id="store"><option>Shopee</option><option>Mercado Livre</option><option>Amazon</option><option>Outra loja</option></select></div>
+<div class="field"><label for="cta">Chamada para ação</label><input id="cta" maxlength="45" value="Confira no link da bio!"></div>
+<div class="field"><label for="link">Seu link de afiliado (opcional)</label><input id="link" type="url" placeholder="Cole o link de afiliado aqui"></div>
+<div class="field"><label for="photo">Foto do produto *</label><div class="upload"><input id="photo" type="file" accept="image/*"><div class="hint">Use uma imagem que você tenha direito de divulgar. JPG, PNG ou WebP.</div></div></div>
+<div class="field"><label for="style">Estilo do anúncio</label><select id="style"><option value="bold">Oferta chamativa</option><option value="clean">Minimalista</option><option value="dark">Tecnologia / escuro</option></select></div>
+<div class="actions"><button class="btn" id="generate">Gerar vídeo vertical</button><button class="btn dark" id="caption">Criar legenda</button></div>
+<div class="status" id="status" aria-live="polite"></div>
+<div class="notice"><b>Como funciona:</b> o vídeo é montado no próprio navegador do seu aparelho. A primeira versão exporta em WebM (formato de vídeo); não precisa enviar a foto do produto para um servidor.</div>
+</section>
+<aside class="preview">
+<div class="phone"><canvas id="canvas" width="720" height="1280"></canvas></div>
+<p>Prévia vertical 9:16 — formato para Reels e TikTok</p>
+<div class="actions"><button class="btn dark" id="download" disabled>Baixar vídeo</button></div>
+<div class="social"><a href="https://www.instagram.com/" target="_blank" rel="noopener">Abrir Instagram ↗</a><a href="https://www.tiktok.com/upload" target="_blank" rel="noopener">Enviar ao TikTok ↗</a></div>
+<p class="small">Depois de baixar, abra o Instagram ou TikTok e selecione o vídeo na galeria do celular. Publicação automática ainda não está conectada.</p>
+</aside>
+</div>
+</main>
+<script>
+const $=id=>document.getElementById(id), canvas=$('canvas'),ctx=canvas.getContext('2d');let productImage=null,videoBlob=null;
+function rounded(x,y,w,h,r,color){ctx.fillStyle=color;ctx.beginPath();ctx.roundRect(x,y,w,h,r);ctx.fill()}
+function draw(time=0){const title=$('title').value.trim()||'Seu próximo achado';const price=$('price').value.trim();const cta=$('cta').value.trim()||'Confira no link da bio!';const style=$('style').value;let bg=style==='dark'?'#101827':style==='clean'?'#f3f5ed':'#c8f169';let fg=style==='clean'||style==='bold'?'#101827':'#fff';ctx.fillStyle=bg;ctx.fillRect(0,0,720,1280);
+if(style==='bold'){ctx.fillStyle='#b4df58';ctx.beginPath();ctx.arc(650,150,230,0,Math.PI*2);ctx.fill()}else if(style==='dark'){ctx.fillStyle='#24334a';ctx.beginPath();ctx.arc(620,180,260,0,Math.PI*2);ctx.fill()}
+ctx.fillStyle=fg;ctx.font='bold 30px Arial';ctx.fillText('CAÇA OFERTAS',55,85);ctx.font='bold 17px Arial';ctx.globalAlpha=.7;ctx.fillText('ACHADO DO DIA',58,125);ctx.globalAlpha=1;
+rounded(48,175,624,690,28,'#ffffff');if(productImage){let ratio=Math.min(570/productImage.width,610/productImage.height);let w=productImage.width*ratio,h=productImage.height*ratio;ctx.drawImage(productImage,(720-w)/2,215+(610-h)/2,w,h)}else{ctx.fillStyle='#dfe5d6';ctx.font='bold 100px Arial';ctx.textAlign='center';ctx.fillText('FOTO',360,540);ctx.textAlign='left'}
+ctx.fillStyle=fg;ctx.font='bold 51px Arial';let words=title.split(' '),lines=[],line='';for(const word of words){let test=(line+' '+word).trim();if(ctx.measureText(test).width>600&&line){lines.push(line);line=word}else line=test}if(line)lines.push(line);lines.slice(0,2).forEach((v,i)=>ctx.fillText(v,55,950+i*62));
+if(price){ctx.fillStyle=style==='dark'?'#c8f169':'#587d1e';ctx.font='bold 62px Arial';ctx.fillText(price,55,1110)}
+rounded(48,1160,624,82,16,style==='dark'?'#c8f169':'#101827');ctx.fillStyle=style==='dark'?'#101827':'#fff';ctx.font='bold 27px Arial';ctx.textAlign='center';ctx.fillText(cta.slice(0,42),360,1210);ctx.textAlign='left';ctx.fillStyle=fg;ctx.globalAlpha=.7;ctx.font='18px Arial';ctx.fillText($('store').value+' • link na bio',55,1260);ctx.globalAlpha=1}
+['title','price','cta','style','store'].forEach(id=>$(id).addEventListener('input',()=>draw()));
+$('photo').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;if(!f.type.startsWith('image/'))return;$('status').textContent='Carregando imagem…';const img=new Image();img.onload=()=>{productImage=img;draw();$('status').textContent='Imagem carregada.'};img.onerror=()=>$('status').textContent='Não foi possível abrir essa imagem.';img.src=URL.createObjectURL(f)});
+$('generate').addEventListener('click',async()=>{if(!$('title').value.trim()){ $('status').textContent='Digite o nome do produto.';return}if(!productImage){$('status').textContent='Escolha uma foto do produto.';return}if(!('MediaRecorder'in window)||!canvas.captureStream){$('status').textContent='Seu navegador não oferece gravação de vídeo. Tente Chrome atualizado.';return}
+$('generate').disabled=true;$('download').disabled=true;$('status').textContent='Gerando vídeo… aguarde cerca de 10 segundos.';draw();const stream=canvas.captureStream(30);let mime='video/webm;codecs=vp9';if(!MediaRecorder.isTypeSupported(mime))mime='video/webm';let recorder;try{recorder=new MediaRecorder(stream,{mimeType:mime,videoBitsPerSecond:4500000})}catch(e){recorder=new MediaRecorder(stream)}const chunks=[];recorder.ondataavailable=e=>{if(e.data&&e.data.size)chunks.push(e.data)};recorder.onstop=()=>{videoBlob=new Blob(chunks,{type:recorder.mimeType||'video/webm'});const url=URL.createObjectURL(videoBlob);$('download').disabled=false;$('download').onclick=()=>{const a=document.createElement('a');a.href=url;a.download='anuncio-caca-ofertas.webm';a.click()};$('status').textContent='Vídeo pronto! Toque em “Baixar vídeo”.';$('generate').disabled=false;stream.getTracks().forEach(t=>t.stop())};recorder.start();const start=performance.now();function frame(now){draw(now-start);if(now-start<10000)requestAnimationFrame(frame);else recorder.stop()}requestAnimationFrame(frame)});
+$('caption').addEventListener('click',()=>{const title=$('title').value.trim()||'Esse achado';const price=$('price').value.trim();const link=$('link').value.trim();const text='🔥 Olha esse achado: '+title+(price?' por '+price:'')+'!\n\nConfira os detalhes'+(link?' aqui: '+link:' pelo link da bio')+'\n\n#ofertas #achadinhos #promocao #comprasonline';if(navigator.clipboard?.writeText){navigator.clipboard.writeText(text).then(()=>$('status').textContent='Legenda copiada!').catch(()=>$('status').textContent=text)}else $('status').textContent=text});
+draw();
+</script>
+</body></html>
