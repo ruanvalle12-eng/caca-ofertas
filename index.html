@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Caça Ofertas: encontre ofertas selecionadas em lojas online.">
+  <title>Caça Ofertas — ofertas que valem a pena</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">OFERTAS EM PREPARAÇÃO <span>•</span> Em breve, achados atualizados das principais lojas</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Caça Ofertas - início"><span class="brand-mark">C</span><span>caça<span class="brand-light">ofertas</span><small>PREÇO BOM É AQUI</small></span></a>
+    <nav class="desktop-nav" aria-label="Navegação principal"><a href="#ofertas">Ofertas</a><a href="#como-funciona">Como funciona</a><a href="#sobre">Sobre</a></nav>
+    <a class="header-cta" href="#ofertas">Explorar ofertas <span>↗</span></a>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> GARIMPANDO PREÇOS PARA VOCÊ</div>
+        <h1>Comprar bem é<br><em>uma caça.</em></h1>
+        <p>Produtos úteis, preços interessantes e oportunidades em um só lugar. Sem perder tempo procurando.</p>
+        <a class="primary-btn" href="#ofertas">Ver ofertas <span>→</span></a>
+        <div class="hero-proof"><span class="proof-icon">✓</span> Curadoria de ofertas em construção</div>
+      </div>
+      <div class="hero-art" aria-label="Ilustração de etiqueta de preço">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="price-tag"><div class="tag-hole"></div><span class="tag-small">CAÇA</span><strong>OFERTA<span>!</span></strong><div class="tag-line"></div><span class="tag-bottom">BOM ACHADO</span></div>
+        <div class="float-card float-top"><span>⌕</span><div><b>Procurando</b><small>bons preços</small></div></div>
+        <div class="float-card float-bottom"><span>↘</span><div><b>Sem enrolação</b><small>só o que interessa</small></div></div>
+        <div class="spark spark-a">✳</div><div class="spark spark-b">✦</div>
+      </div>
+    </section>
+    <section class="trust-strip"><div><b>3</b><span>grandes lojas<br>no radar</span></div><i></i><div><b>100%</b><span>foco em<br>bons achados</span></div><i></i><div><b>24/7</b><span>acesso pelo<br>celular ou PC</span></div></section>
+    <section class="offers-section" id="ofertas">
+      <div class="section-heading"><div><div class="eyebrow">VITRINE DE ACHADOS</div><h2>Ofertas em destaque<span>.</span></h2><p>Busque por produto ou filtre por loja e categoria.</p></div><span class="live-label"><span class="pulse"></span> CATÁLOGO EM CONFIGURAÇÃO</span></div>
+      <div class="toolbar"><label class="search-box"><span>⌕</span><input id="search" type="search" placeholder="O que você está procurando?" autocomplete="off"></label><select id="store-filter" aria-label="Filtrar por loja"><option value="all">Todas as lojas</option><option value="Shopee">Shopee</option><option value="Mercado Livre">Mercado Livre</option><option value="Amazon">Amazon</option></select><select id="category-filter" aria-label="Filtrar por categoria"><option value="all">Todas as categorias</option><option value="Casa">Casa</option><option value="Tecnologia">Tecnologia</option><option value="Beleza">Beleza</option><option value="Automotivo">Automotivo</option><option value="Moda">Moda</option></select></div>
+      <div class="offer-grid" id="offer-grid"><div class="empty-state"><div class="empty-icon">⌕</div><h3>Estamos preparando os achados.</h3><p>As vitrines da Shopee, Mercado Livre e Amazon ainda serão conectadas. Assim que as integrações forem configuradas, as ofertas aparecerão aqui.</p><span class="empty-status"><span class="pulse"></span> CONEXÕES PENDENTES</span></div></div>
+    </section>
+    <section class="how-section" id="como-funciona"><div class="how-intro"><div class="eyebrow">SIMPLES ASSIM</div><h2>Menos busca.<br><em>Mais economia.</em></h2></div><div class="steps"><article><span>01</span><h3>Você procura</h3><p>Digite o produto ou navegue pelas categorias.</p></article><article><span>02</span><h3>Compara</h3><p>Veja preço, loja e informações da oferta.</p></article><article><span>03</span><h3>Vai direto</h3><p>Abra a página do produto na loja parceira.</p></article></div></section>
+    <section class="about-section" id="sobre"><div class="about-symbol">C<span>O</span></div><div><div class="eyebrow">SOBRE O PROJETO</div><h2>Caçar ofertas é levar seu dinheiro mais longe.</h2><p>O Caça Ofertas reúne oportunidades de lojas parceiras para facilitar sua pesquisa. A disponibilidade, os preços e as condições são definidos pelas próprias lojas e podem mudar a qualquer momento.</p></div></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">C</span><span>caça<span class="brand-light">ofertas</span><small>PREÇO BOM É AQUI</small></span></a><p>© <span id="year"></span> Caça Ofertas. Todos os direitos reservados.</p><p class="disclosure">Podemos receber comissão por compras feitas por links de afiliados, sem custo adicional para você.</p></footer>
+  <script src="app.js"></script>
+</body>
+</html>
