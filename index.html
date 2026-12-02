@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101827">
+  <meta name="theme-color" content="#171717">
   <meta name="description" content="Caça Ofertas: encontre ofertas selecionadas em lojas online.">
   <title>Caça Ofertas — ofertas que valem a pena</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -11,7 +11,13 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body><button class="co-menu-trigger" id="coMenuTrigger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<div class="co-menu-shade" id="coMenuShade"></div>
+<nav class="co-menu-panel" id="coMenuPanel" aria-label="Menu principal">
+ <div class="co-menu-head"><strong>CAÇA OFERTAS</strong><button id="coMenuClose" aria-label="Fechar menu">×</button></div>
+ <a href="index.html">Início</a><a href="index.html#ofertas">Ofertas</a><a href="gestao.html">Central de gestão</a><a href="videos.html">Estúdio de vídeos</a><a href="painel.html">Desempenho</a>
+ <div class="co-menu-foot">Caça Ofertas</div>
+</nav>
   <div class="announcement">OFERTAS EM PREPARAÇÃO <span>•</span> Em breve, achados atualizados das principais lojas</div>
   <header class="site-header">
     <a class="brand" href="#" aria-label="Caça Ofertas - início"><span class="brand-mark">C</span><span>caça<span class="brand-light">ofertas</span><small>PREÇO BOM É AQUI</small></span></a>
@@ -46,5 +52,5 @@
   </main>
   <footer><a class="brand footer-brand" href="#"><span class="brand-mark">C</span><span>caça<span class="brand-light">ofertas</span><small>PREÇO BOM É AQUI</small></span></a><p>© <span id="year"></span> Caça Ofertas. Todos os direitos reservados.</p><p class="disclosure">Podemos receber comissão por compras feitas por links de afiliados, sem custo adicional para você.</p></footer>
   <script src="app.js"></script>
-</body>
+<script>(function(){const b=document.getElementById('coMenuTrigger'),s=document.getElementById('coMenuShade'),x=document.getElementById('coMenuClose');if(!b||!s||!x)return;function toggle(v){document.body.classList.toggle('co-menu-open',v);b.setAttribute('aria-expanded',String(v));}b.addEventListener('click',()=>toggle(!document.body.classList.contains('co-menu-open')));s.addEventListener('click',()=>toggle(false));x.addEventListener('click',()=>toggle(false));document.addEventListener('keydown',e=>{if(e.key==='Escape')toggle(false)});})();</script></body>
 </html>
