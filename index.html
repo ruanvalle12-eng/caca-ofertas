@@ -1,56 +1,43 @@
-<!doctype html>
-<html lang="pt-BR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171717">
-  <meta name="description" content="Caça Ofertas: encontre ofertas selecionadas em lojas online.">
-  <title>Caça Ofertas — ofertas que valem a pena</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body><button class="co-menu-trigger" id="coMenuTrigger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
-<div class="co-menu-shade" id="coMenuShade"></div>
-<nav class="co-menu-panel" id="coMenuPanel" aria-label="Menu principal">
- <div class="co-menu-head"><strong>CAÇA OFERTAS</strong><button id="coMenuClose" aria-label="Fechar menu">×</button></div>
- <a href="index.html">Início</a><a href="index.html#ofertas">Ofertas</a><a href="gestao.html">Central de gestão</a><a href="videos.html">Estúdio de vídeos</a><a href="painel.html">Desempenho</a>
- <div class="co-menu-foot">Caça Ofertas</div>
-</nav>
-  <div class="announcement">OFERTAS EM PREPARAÇÃO <span>•</span> Em breve, achados atualizados das principais lojas</div>
-  <header class="site-header">
-    <a class="brand" href="#" aria-label="Caça Ofertas - início"><span class="brand-mark">C</span><span>caça<span class="brand-light">ofertas</span><small>PREÇO BOM É AQUI</small></span></a>
-    <nav class="desktop-nav" aria-label="Navegação principal"><a href="#ofertas">Ofertas</a><a href="#como-funciona">Como funciona</a><a href="#sobre">Sobre</a><a href="videos.html">Criar vídeos</a><a href="painel.html">Desempenho</a><a href="gestao.html">Gestão</a></nav>
-    <a class="header-cta" href="gestao.html">Painel de gestão <span>↗</span></a>
-  </header>
-  <main>
-    <section class="hero">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="pulse"></span> GARIMPANDO PREÇOS PARA VOCÊ</div>
-        <h1>Comprar bem é<br><em>uma caça.</em></h1>
-        <p>Produtos úteis, preços interessantes e oportunidades em um só lugar. Sem perder tempo procurando.</p>
-        <a class="primary-btn" href="#ofertas">Ver ofertas <span>→</span></a>
-        <div class="hero-proof"><span class="proof-icon">✓</span> Curadoria de ofertas em construção</div>
-      </div>
-      <div class="hero-art" aria-label="Ilustração de etiqueta de preço">
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="price-tag"><div class="tag-hole"></div><span class="tag-small">CAÇA</span><strong>OFERTA<span>!</span></strong><div class="tag-line"></div><span class="tag-bottom">BOM ACHADO</span></div>
-        <div class="float-card float-top"><span>⌕</span><div><b>Procurando</b><small>bons preços</small></div></div>
-        <div class="float-card float-bottom"><span>↘</span><div><b>Sem enrolação</b><small>só o que interessa</small></div></div>
-        <div class="spark spark-a">✳</div><div class="spark spark-b">✦</div>
-      </div>
-    </section>
-    <section class="trust-strip"><div><b>3</b><span>grandes lojas<br>no radar</span></div><i></i><div><b>100%</b><span>foco em<br>bons achados</span></div><i></i><div><b>24/7</b><span>acesso pelo<br>celular ou PC</span></div></section>
-    <section class="offers-section" id="ofertas">
-      <div class="section-heading"><div><div class="eyebrow">VITRINE DE ACHADOS</div><h2>Ofertas em destaque<span>.</span></h2><p>Busque por produto ou filtre por loja e categoria.</p></div><span class="live-label"><span class="pulse"></span> CATÁLOGO EM CONFIGURAÇÃO</span></div>
-      <div class="toolbar"><label class="search-box"><span>⌕</span><input id="search" type="search" placeholder="O que você está procurando?" autocomplete="off"></label><select id="store-filter" aria-label="Filtrar por loja"><option value="all">Todas as lojas</option><option value="Shopee">Shopee</option><option value="Mercado Livre">Mercado Livre</option><option value="Amazon">Amazon</option></select><select id="category-filter" aria-label="Filtrar por categoria"><option value="all">Todas as categorias</option><option value="Casa">Casa</option><option value="Tecnologia">Tecnologia</option><option value="Beleza">Beleza</option><option value="Automotivo">Automotivo</option><option value="Moda">Moda</option></select></div>
-      <div class="offer-grid" id="offer-grid"><div class="empty-state"><div class="empty-icon">⌕</div><h3>Estamos preparando os achados.</h3><p>As vitrines da Shopee, Mercado Livre e Amazon ainda serão conectadas. Assim que as integrações forem configuradas, as ofertas aparecerão aqui.</p><span class="empty-status"><span class="pulse"></span> CONEXÕES PENDENTES</span></div></div>
-    </section>
-    <section class="how-section" id="como-funciona"><div class="how-intro"><div class="eyebrow">SIMPLES ASSIM</div><h2>Menos busca.<br><em>Mais economia.</em></h2></div><div class="steps"><article><span>01</span><h3>Você procura</h3><p>Digite o produto ou navegue pelas categorias.</p></article><article><span>02</span><h3>Compara</h3><p>Veja preço, loja e informações da oferta.</p></article><article><span>03</span><h3>Vai direto</h3><p>Abra a página do produto na loja parceira.</p></article></div></section>
-    <section class="about-section" id="sobre"><div class="about-symbol">C<span>O</span></div><div><div class="eyebrow">SOBRE O PROJETO</div><h2>Caçar ofertas é levar seu dinheiro mais longe.</h2><p>O Caça Ofertas reúne oportunidades de lojas parceiras para facilitar sua pesquisa. A disponibilidade, os preços e as condições são definidos pelas próprias lojas e podem mudar a qualquer momento.</p></div></section>
-  </main>
-  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">C</span><span>caça<span class="brand-light">ofertas</span><small>PREÇO BOM É AQUI</small></span></a><p>© <span id="year"></span> Caça Ofertas. Todos os direitos reservados.</p><p class="disclosure">Podemos receber comissão por compras feitas por links de afiliados, sem custo adicional para você.</p></footer>
-  <script src="app.js"></script>
-<script>(function(){const b=document.getElementById('coMenuTrigger'),s=document.getElementById('coMenuShade'),x=document.getElementById('coMenuClose');if(!b||!s||!x)return;function toggle(v){document.body.classList.toggle('co-menu-open',v);b.setAttribute('aria-expanded',String(v));}b.addEventListener('click',()=>toggle(!document.body.classList.contains('co-menu-open')));s.addEventListener('click',()=>toggle(false));x.addEventListener('click',()=>toggle(false));document.addEventListener('keydown',e=>{if(e.key==='Escape')toggle(false)});})();</script></body>
-</html>
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0b0f"><title>Dashboard — Caça Ofertas</title><link rel="stylesheet" href="style.css"></head><body><aside class="sidebar" id="sidebar">
+ <a class="side-brand" href="index.html"><span class="brand-symbol">C</span><span>CAÇA OFERTAS<small>AFILIADOS • STUDIO</small></span></a>
+ <div class="side-label">WORKSPACE</div>
+ <a class="side-link" href="index.html"><span>▦</span>Dashboard</a>
+ <a class="side-link" href="plugins.html"><span>⌘</span>Plugins <i class="nav-count">5</i></a>
+ <a class="side-link" href="videos.html"><span>▶</span>Gerador de vídeos</a>
+ <a class="side-link" href="ofertas.html"><span>◇</span>Ofertas</a>
+ <div class="side-label side-lower">GESTÃO</div>
+ <a class="side-link" href="painel.html"><span>▥</span>Analytics</a>
+ <a class="side-link" href="configuracoes.html"><span>⚙</span>Configurações</a>
+ <div class="sidebar-bottom"><div class="avatar">CO</div><div><b>Caça Ofertas</b><small>Painel administrativo</small></div><span class="online-dot"></span></div>
+</aside><div class="sidebar-scrim" id="sidebarScrim"></div>
+<div class="app-main"><header class="topbar"><button class="mobile-menu" id="mobileMenu" aria-label="Abrir menu">☰</button><div class="breadcrumbs">Workspace <span>/</span> <b>Caça Ofertas</b></div><div class="top-actions"><span class="top-status"><i></i> Ambiente local</span><button class="icon-btn" aria-label="Ajuda" onclick="location.href='configuracoes.html#ajuda'">?</button><div class="avatar small-avatar">CO</div></div></header>
+<main class="page">
+ <div class="page-head"><div><div class="eyebrow">OVERVIEW / WORKSPACE</div><h1>Dashboard</h1><p class="lead">Acompanhe a operação do Caça Ofertas em um só lugar.</p></div><a class="btn secondary" href="ofertas.html">＋ Adicionar oferta</a></div>
+ <section class="grid grid-4" id="metrics">
+  <article class="card metric-card"><div class="metric-label">Produtos cadastrados</div><div class="metric" id="mProducts">—</div><div class="metric-note">Neste navegador</div></article>
+  <article class="card metric-card"><div class="metric-label">Vídeos gerados nesta sessão</div><div class="metric" id="mVideos">—</div><div class="metric-note">Arquivos criados no Estúdio</div></article>
+  <article class="card metric-card"><div class="metric-label">Lojas com integração</div><div class="metric" id="mStores">0 / 3</div><div class="metric-note">Conexões oficiais pendentes</div></article>
+  <article class="card metric-card"><div class="metric-label">Vendas / comissão</div><div class="metric" id="mSales">—</div><div class="metric-note">Importe relatórios no Analytics</div></article>
+ </section>
+ <section class="grid grid-2 section">
+  <article class="panel"><h2>Visão da operação</h2><p class="panel-desc">Status atual das principais áreas do projeto.</p>
+   <div class="rows">
+    <div class="operation-row"><span>Catálogo de produtos</span><span class="pill pending" id="catState">Aguardando produtos</span></div>
+    <div class="operation-row"><span>Gerador de vídeos</span><span class="pill ready">Disponível no navegador</span></div>
+    <div class="operation-row"><span>Integrações de lojas</span><span class="pill pending">Configuração necessária</span></div>
+    <div class="operation-row"><span>Publicação em redes sociais</span><span class="pill pending">Não conectada</span></div>
+   </div>
+  </article>
+  <article class="panel"><h2>Acesso rápido</h2><p class="panel-desc">Continue de onde parou.</p>
+   <div class="quick-links"><a href="plugins.html"><span>⌘</span><div><b>Central de plugins</b><small>Gerencie as integrações</small></div><strong>↗</strong></a><a href="videos.html"><span>▶</span><div><b>Gerador de vídeos</b><small>Produza peças verticais</small></div><strong>↗</strong></a><a href="painel.html"><span>▥</span><div><b>Analytics</b><small>Importe relatórios e acompanhe resultados</small></div><strong>↗</strong></a></div>
+  </article>
+ </section>
+ <section class="panel section"><div class="section-head"><div><h2>Atividade recente</h2><p class="panel-desc">Informações disponíveis neste navegador.</p></div><span class="tag">DADOS LOCAIS</span></div><div id="activity" class="empty">Ainda não há atividade registrada.</div></section>
+ <section class="grid grid-3 section">
+  <a class="card feature-card" href="plugins.html"><span class="feature-icon">⌘</span><h2>Plugins</h2><p>Conexões com marketplaces, redes sociais e ferramentas de IA.</p><b>Ver integrações →</b></a>
+  <a class="card feature-card" href="videos.html"><span class="feature-icon">▶</span><h2>Estúdio de vídeos</h2><p>Crie vídeos promocionais e gerencie a fila de produção.</p><b>Abrir estúdio →</b></a>
+  <a class="card feature-card" href="configuracoes.html"><span class="feature-icon">⚙</span><h2>Configurações</h2><p>Preferências do painel e informações do ambiente.</p><b>Configurar →</b></a>
+ </section>
+ <p class="foot section">Os indicadores são preenchidos apenas com dados disponíveis no navegador ou relatórios importados. Nenhuma venda, comissão ou integração fictícia é exibida.</p>
+</main></div><script>(function(){const b=document.getElementById('mobileMenu'),s=document.getElementById('sidebarScrim'),a=document.getElementById('sidebar');if(!b||!s||!a)return;function t(v){a.classList.toggle('open',v);s.classList.toggle('show',v)}b.addEventListener('click',()=>t(!a.classList.contains('open')));s.addEventListener('click',()=>t(false));document.addEventListener('keydown',e=>{if(e.key==='Escape')t(false)});})();</script><script>
+const money=n=>Number(n||0).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});let p=[],v=0;try{p=JSON.parse(localStorage.getItem('co2')||'{}').products||[]}catch{}try{v=JSON.parse(localStorage.getItem('co_video_results')||'0')}catch{}document.getElementById('mProducts').textContent=p.length;document.getElementById('mVideos').textContent=Number(v)||0;const d=JSON.parse(localStorage.getItem('co_dashboard_v1')||'{}');let orders=(d.salesRows||[]).filter(x=>!/cancel|rejeit|nao pago|não pago/i.test(x.status||''));document.getElementById('mSales').textContent=orders.length?money(orders.reduce((a,x)=>a+(+x.commission||0),0)):'—';document.getElementById('catState').textContent=p.length+' produto(s)';if(p.length)document.getElementById('catState').className='pill ready';if(p.length)document.getElementById('activity').textContent=p.length+' produto(s) cadastrado(s) localmente. Acesse Ofertas para revisar o catálogo.';</script></body></html>
