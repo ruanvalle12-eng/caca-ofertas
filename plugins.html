@@ -28,5 +28,51 @@
 <article class="plugin-card"><div class="plugin-logo">GH</div><div class="plugin-meta"><b>GitHub</b><span class="pill ready">Repositório publicado</span></div><p>Versionamento do código-fonte do Caça Ofertas.</p><a class="btn secondary" href="https://github.com/ruanvalle12-eng/caca-ofertas" target="_blank" rel="noopener">Abrir repositório ↗</a></article>
 <article class="plugin-card"><div class="plugin-logo">R</div><div class="plugin-meta"><b>Render</b><span class="pill ready">Hospedagem ativa</span></div><p>Hospedagem do painel e publicação do site.</p><a class="btn secondary" href="https://dashboard.render.com/" target="_blank" rel="noopener">Abrir painel ↗</a></article>
 </div></div>
+
+<div class="panel section" id="conexoes-reais">
+ <div class="section-head"><div><h2>Conexões reais — teste de autorização</h2><p class="panel-desc">Backend OAuth publicado em serviço separado. O status é consultado ao vivo.</p></div><button class="btn secondary" id="refreshIntegrations" type="button">Atualizar status</button></div>
+ <div id="apiHealth" class="alert-note">Verificando serviço de integrações...</div>
+ <div class="grid grid-3">
+  <article class="plugin-card"><div class="plugin-meta"><b>Mercado Livre</b><span class="pill pending" id="mlState">Verificando</span></div><p>Autorize sua conta e teste a leitura do perfil.</p><a class="btn" href="https://caca-ofertas-integracoes.onrender.com/auth/mercadolivre/start">Conectar Mercado Livre</a><button class="btn secondary" id="mlTest" type="button">Testar conexão</button><small>Callback: https://caca-ofertas-integracoes.onrender.com/auth/mercadolivre/callback</small></article>
+  <article class="plugin-card"><div class="plugin-meta"><b>Instagram</b><span class="pill pending" id="igState">Verificando</span></div><p>Login oficial Instagram API. Exige app Meta e conta profissional elegível.</p><a class="btn" href="https://caca-ofertas-integracoes.onrender.com/auth/instagram/start">Conectar Instagram</a><button class="btn secondary" id="igTest" type="button">Testar conexão</button><small>Callback: https://caca-ofertas-integracoes.onrender.com/auth/instagram/callback</small></article>
+  <article class="plugin-card"><div class="plugin-meta"><b>TikTok</b><span class="pill pending" id="ttState">Verificando</span></div><p>Login oficial e consulta do perfil. Publicação pública exige permissões e auditoria.</p><a class="btn" href="https://caca-ofertas-integracoes.onrender.com/auth/tiktok/start">Conectar TikTok</a><button class="btn secondary" id="ttTest" type="button">Testar conexão</button><small>Callback: https://caca-ofertas-integracoes.onrender.com/auth/tiktok/callback</small></article>
+ </div>
+ <div class="alert-note section"><b>Configuração necessária:</b> crie os aplicativos de desenvolvedor e cadastre os endereços de callback exibidos nos cartões. Depois adicione as chaves como variáveis secretas no Render. Não envie Client Secret ou tokens por aqui.</div>
+ <div id="testResult" class="help" aria-live="polite"></div>
+</div>
 <div class="alert-note section"><b>Importante:</b> esta tela é um catálogo e centro de preparação. Os botões abrem os portais oficiais; não autenticam nem conectam contas automaticamente. Nunca cole tokens secretos no navegador. Credenciais de API devem ficar em variáveis de ambiente no servidor.</div>
-<footer class="site-footer"><div><b>CAÇA OFERTAS</b><p>Ofertas, cupons e achadinhos. Alguns links podem gerar comissão sem custo adicional.</p><div class="social-links"><a href="https://www.instagram.com/0fertas_1/" target="_blank" rel="noopener">Instagram · @0fertas_1 ↗</a><a href="https://www.tiktok.com/@caa.ofertas962" target="_blank" rel="noopener">TikTok · @caa.ofertas962 ↗</a></div></div><nav aria-label="Links legais"><a href="contato.html">Contato</a><a href="privacidade.html">Privacidade</a><a href="termos.html">Termos de Uso</a><a href="cookies.html">Cookies</a><a href="afiliados.html">Aviso de Afiliados</a></nav><small>© 2026 Caça Ofertas. Todos os direitos reservados.</small></footer></main></div><script>(function(){const b=document.getElementById('mobileMenu'),s=document.getElementById('sidebarScrim'),a=document.getElementById('sidebar');if(!b||!s||!a)return;function t(v){a.classList.toggle('open',v);s.classList.toggle('show',v)}b.addEventListener('click',()=>t(!a.classList.contains('open')));s.addEventListener('click',()=>t(false));document.addEventListener('keydown',e=>{if(e.key==='Escape')t(false)});})();</script></body></html>
+<footer class="site-footer"><div><b>CAÇA OFERTAS</b><p>Ofertas, cupons e achadinhos. Alguns links podem gerar comissão sem custo adicional.</p><div class="social-links"><a href="https://www.instagram.com/0fertas_1/" target="_blank" rel="noopener">Instagram · @0fertas_1 ↗</a><a href="https://www.tiktok.com/@caa.ofertas962" target="_blank" rel="noopener">TikTok · @caa.ofertas962 ↗</a></div></div><nav aria-label="Links legais"><a href="contato.html">Contato</a><a href="privacidade.html">Privacidade</a><a href="termos.html">Termos de Uso</a><a href="cookies.html">Cookies</a><a href="afiliados.html">Aviso de Afiliados</a></nav><small>© 2026 Caça Ofertas. Todos os direitos reservados.</small></footer></main></div><script>(function(){const b=document.getElementById('mobileMenu'),s=document.getElementById('sidebarScrim'),a=document.getElementById('sidebar');if(!b||!s||!a)return;function t(v){a.classList.toggle('open',v);s.classList.toggle('show',v)}b.addEventListener('click',()=>t(!a.classList.contains('open')));s.addEventListener('click',()=>t(false));document.addEventListener('keydown',e=>{if(e.key==='Escape')t(false)});})();</script>
+<script>
+(function(){
+ const API='https://caca-ofertas-integracoes.onrender.com';
+ const ids={mercadolivre:'mlState',instagram:'igState',tiktok:'ttState'};
+ const labels={mercadolivre:'Mercado Livre',instagram:'Instagram',tiktok:'TikTok'};
+ const el=id=>document.getElementById(id);
+ function setState(key,text,kind){const n=el(ids[key]);if(n){n.textContent=text;n.className='pill '+kind;}}
+ async function refresh(){
+  const health=el('apiHealth'); if(health)health.textContent='Acordando serviço e consultando integrações...';
+  try{
+   const r=await fetch(API+'/api/status'); if(!r.ok)throw new Error('HTTP '+r.status);
+   const d=await r.json();
+   if(health)health.textContent='Backend online · modo de teste · '+d.warning;
+   for(const key of Object.keys(ids)){
+    const p=d.providers[key];
+    setState(key,p.connected?'Conectado nesta sessão':(p.configured?'Pronto para autorizar':'Faltam credenciais'),p.connected?'ready':'pending');
+   }
+  }catch(e){if(health)health.textContent='Backend ainda iniciando ou indisponível. Aguarde alguns segundos e atualize.';}
+ }
+ async function test(key,path){
+  const out=el('testResult'); if(out)out.textContent='Testando '+labels[key]+'...';
+  try{const r=await fetch(API+path);const d=await r.json();if(!r.ok)throw new Error(d.error||'Falha no teste');if(out)out.textContent='Teste aprovado: '+labels[key]+' — '+JSON.stringify(d);}
+  catch(e){if(out)out.textContent='Teste não concluído: '+e.message;}
+ }
+ el('refreshIntegrations')?.addEventListener('click',refresh);
+ el('mlTest')?.addEventListener('click',()=>test('mercadolivre','/api/test/mercadolivre'));
+ el('igTest')?.addEventListener('click',()=>test('instagram','/api/test/instagram'));
+ el('ttTest')?.addEventListener('click',()=>test('tiktok','/api/test/tiktok'));
+ const params=new URLSearchParams(location.search);const c=params.get('connect');
+ if(c&&el('testResult')){el('testResult').textContent='Resultado da autorização: '+c.replaceAll('_',' ');history.replaceState({},'',location.pathname);}
+ refresh();
+})();
+</script>
+</body></html>
