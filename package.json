@@ -1,0 +1,7 @@
+{
+  "name": "caca-ofertas-platform",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "start": "node integrations-api/server.js" },
+  "engines": { "node": ">=20" }
+}
