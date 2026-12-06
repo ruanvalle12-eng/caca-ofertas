@@ -1,0 +1,8 @@
+{
+  "name": "caca-ofertas-integrations",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OAuth bridge for Caça Ofertas integrations",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}
